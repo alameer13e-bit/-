@@ -704,4 +704,11 @@ button.cell small{font-size:10.5px;font-weight:500;opacity:.8}
 })();
 </script>
 </body>
+<script>
+["icon","apple-touch-icon"].forEach(function(r){
+  var l=document.createElement("link");l.rel=r;l.href="icon.png";document.head.appendChild(l);
+});
+document.getElementById("hello").insertAdjacentHTML("afterbegin",
+  '<img src="icon.png" alt="" style="width:44px;height:44px;border-radius:12px;vertical-align:middle;margin-inline-end:10px">');
+</script>
 </html>
